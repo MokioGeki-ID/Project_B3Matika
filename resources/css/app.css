@@ -12,6 +12,9 @@
 /* Import Visualization Styles */
 @import './viz.css';
 
+/* Import Games & Puzzle Premium Design System */
+@import './games-puzzle-design.css';
+
 /* ─── 1. Design Tokens ─────────────────────────────────────────────── */
 :root {
   /* Brand */
